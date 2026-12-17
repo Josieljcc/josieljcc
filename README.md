@@ -1,128 +1,29 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=150&section=header&fontSize=90" />
+# Josiel da Costa Carvalho
 
+**Frontend Engineer** na Hotmart · React, TypeScript e microfrontends
 
+Engenheiro de frontend no core da área de membros. Trabalho num time de 15 pessoas, na área administrativa e na casca em que se plugam microfrontends de vários times. Puxei a migração do design system, com propostas de arquitetura, revamp visual e agentes de IA para acelerar o trabalho.
 
-<br>
-<div style="display: flex; flex-wrap: wrap; justify-content: space-between;">
-	<div class="table-container">
-    <h1 style="font-size: 36px; font-weight: bold;">Core</h1>
-    <table style="width:100%;float:left">
-      <tr>
-	    <td>
-          <span><b><center></center></b></span>
-          <img height=65px src="https://raw.githubusercontent.com/lucas-de-lima/Lucas-De-Lima/main/assets/png/javascript.png">
-        </td>
-        <td>
-          <span><b><center></center></b></span>
-          <img height=65px src="https://raw.githubusercontent.com/lucas-de-lima/Lucas-De-Lima/main/assets/png/typescript.png">
-        </td>
-		<td>
-          <span><b><center></center></b></span>
-          <img height=65px src="https://raw.githubusercontent.com/lucas-de-lima/Lucas-De-Lima/main/assets/png/git.png">
-        </td>
-		<td>
-          <span><b><center></center></b></span>
-          <img height=65px src="https://raw.githubusercontent.com/lucas-de-lima/Lucas-De-Lima/main/assets/png/docker.png">
-        </td>
-      </tr>
-    </table>
-  </div>
-  <div class="table-container">
-    <h1 style="font-size: 36px; font-weight: bold;">Front-end</h1>
-    <table style="width:100%;float:left">
-      <tr>
-        <td>
-          <span><b><center></center></b></span>
-          <img height=60px src="https://raw.githubusercontent.com/lucas-de-lima/Lucas-De-Lima/main/assets/png/react.png">
-        </td>
-		<td>
-          <span><b><center></center></b></span>
-          <img height=60px src="https://raw.githubusercontent.com/lucas-de-lima/Lucas-De-Lima/main/assets/png/reactRouter.png">
-        </td>
-        <td>
-          <span><b><center></center></b></span>
-          <img height=60px src="https://raw.githubusercontent.com/lucas-de-lima/Lucas-De-Lima/main/assets/png/context-Api.png">
-        </td>
-        <td>
-          <span><b><center></center></b></span>
-          <img height=60px src="https://raw.githubusercontent.com/lucas-de-lima/Lucas-De-Lima/main/assets/png/redux.png">
-        </td>
-        <td>
-          <span><b><center></center></b></span>
-          <img height=65px src="https://raw.githubusercontent.com/lucas-de-lima/Lucas-De-Lima/main/assets/png/html.png">
-        </td>
-        <td>
-          <span><b><center></center></b></span>
-          <img height=65px src="https://raw.githubusercontent.com/lucas-de-lima/Lucas-De-Lima/main/assets/png/css.png">
-        </td>
-      </tr>
-    </table>
-  </div>
-  <div class="table-container">
-    <h1 style="font-size: 36px; font-weight: bold;">Back-end</h1>
-    <table style="width:100%;float:left">
-      <tr>
-        <td>
-          <span><b><center></center></b></span>
-          <img height=65px src="https://raw.githubusercontent.com/lucas-de-lima/Lucas-De-Lima/main/assets/png/nodejs.png">
-        </td>
-        <td>
-          <span><b><center></center></b></span>
-          <img height=65px src="https://raw.githubusercontent.com/lucas-de-lima/Lucas-De-Lima/main/assets/png/express.png">
-        </td>
-        <td>
-          <span><b><center></center></b></span>
-          <img height=65px src="https://raw.githubusercontent.com/lucas-de-lima/Lucas-De-Lima/main/assets/png/sequelize.png">
-        </td>
-        <td>
-          <span><b><center></center></b></span>
-          <img height=65px src="https://raw.githubusercontent.com/lucas-de-lima/Lucas-De-Lima/main/assets/png/mysql.png">
-        </td>
-		<td>
-          <span><b><center></center></b></span>
-          <img height=65px src="https://raw.githubusercontent.com/lucas-de-lima/Lucas-De-Lima/main/assets/png/jwt.png">
-        </td>
-        <td>
-          <span><b><center></center></b></span>
-          <img height=65px src="https://raw.githubusercontent.com/lucas-de-lima/Lucas-De-Lima/main/assets/png/joi.png">
-        </td>
-     </tr>
-   </table>
-   <div class="table-container">
-    <h1 style="font-size: 36px; font-weight: bold;">Testing</h1>
-    <table style="width:100%;float:left">
-      <tr>
-        <td>
-          <span><b><center></center></b></span>
-          <img height=65px src="https://raw.githubusercontent.com/lucas-de-lima/Lucas-De-Lima/main/assets/png/TestingLibrary.png">
-        </td>
-		<td>
-          <span><b><center></center></b></span>
-          <img height=65px src="https://raw.githubusercontent.com/lucas-de-lima/Lucas-De-Lima/main/assets/png/jest.png">
-        </td>
-		<td>
-          <span><b><center></center></b></span>
-          <img height=65px src="https://raw.githubusercontent.com/lucas-de-lima/Lucas-De-Lima/main/assets/png/chai.png">
-        </td>
-		<td>
-          <span><b><center></center></b></span>
-          <img height=65px src="https://raw.githubusercontent.com/lucas-de-lima/Lucas-De-Lima/main/assets/png/mocha.png">
-        </td>
-      </tr>
-    </table>
-  </div>
- </div>     
+Parnaíba, PI · remoto · [LinkedIn](https://www.linkedin.com/in/josiel-da-costa/)
 
-<br/>
+## Stack
 
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Redux](https://img.shields.io/badge/Redux-764ABC?style=flat-square&logo=redux&logoColor=white)
+![Zustand](https://img.shields.io/badge/Zustand-443E38?style=flat-square&logo=zustand&logoColor=white)
+![Styled Components](https://img.shields.io/badge/Styled_Components-DB7093?style=flat-square&logo=styledcomponents&logoColor=white)
+![Jest](https://img.shields.io/badge/Jest-C21325?style=flat-square&logo=jest&logoColor=white)
+![Testing Library](https://img.shields.io/badge/Testing_Library-E33332?style=flat-square&logo=testinglibrary&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 
-## Profile stats 📊
+## No trabalho
 
-<div style="display: flex; justify-content: center;">
-  <img src="https://github-readme-stats-josieljcc.vercel.app/api?username=josieljcc&theme=tokyonight&title_color=8E2DE2&text_color=fff&layout=compact" alt="josieljcc :: Top Langs" />
-  <img src="https://github-readme-stats-josieljcc.vercel.app/api/top-langs/?username=josieljcc&show_icons=true&theme=tokyonight&title_color=8E2DE2&text_color=fff&icon_color=8E2DE2" alt="josieljcc :: Top Langs" />
-</div>
+- Microfrontends com Module Federation
+- Design system, Redux, Zustand e Styled Components
+- Testes com Jest e React Testing Library
+- CI/CD com GitHub Actions
+- Monitoramento de produção e revisão de código, com design e backend
 
-
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=150&section=footer&fontSize=90" />
+O código do produto na Hotmart é privado. Os repositórios públicos deste perfil são estudos e experimentos, não o trabalho do dia a dia.
