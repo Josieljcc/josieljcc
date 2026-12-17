@@ -14,7 +14,8 @@ Parnaíba, PI · remoto · [LinkedIn](https://www.linkedin.com/in/josiel-da-cost
 ![Redux](https://img.shields.io/badge/Redux-764ABC?style=flat-square&logo=redux&logoColor=white)
 ![Zustand](https://img.shields.io/badge/Zustand-443E38?style=flat-square&logo=zustand&logoColor=white)
 ![Styled Components](https://img.shields.io/badge/Styled_Components-DB7093?style=flat-square&logo=styledcomponents&logoColor=white)
-![Jest](https://img.shields.io/badge/Jest-C21325?style=flat-square&logo=jest&logoColor=white)
+![Jest](https://img.shields.io/badge/Jest-C21325.png?style=flat-square&logo=jest&logoColor=white)
+![Vitest](https://img.shields.io/badge/Vitest-6E9F18.png?style=flat-square&logo=vitest&logoColor=white)
 ![Testing Library](https://img.shields.io/badge/Testing_Library-E33332?style=flat-square&logo=testinglibrary&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 
@@ -22,7 +23,7 @@ Parnaíba, PI · remoto · [LinkedIn](https://www.linkedin.com/in/josiel-da-cost
 
 - Microfrontends com Module Federation
 - Design system, Redux, Zustand e Styled Components
-- Testes com Jest e React Testing Library
+- Testes com Jest, Vitest e React Testing Library
 - CI/CD com GitHub Actions
 - Monitoramento de produção e revisão de código, com design e backend
 
